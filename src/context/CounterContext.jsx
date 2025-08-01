@@ -1,0 +1,17 @@
+import { createContext, useState } from "react";
+
+
+export const CounterContext = createContext()
+
+
+
+const CounterProvider = ({children}) => {
+const [counter , setCounter] = useState(1)
+return(
+    <CounterContext.Provider value={{counter, setCounter}}>
+{children}
+    </CounterContext.Provider>
+)
+
+}
+export default CounterProvider ; 
